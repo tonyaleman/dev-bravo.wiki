@@ -6,7 +6,7 @@
 - [x] Sign-in page
 - [x] Hardcoded game card
 - [x] External JavaScript - [evidence](https://github.com/tonyaleman/dev-bravo/blob/main/pages/login.html#L50)
-- [x] Bootstrap 5 included - []
+- [x] Bootstrap 5 included - [evidence](https://github.com/tonyaleman/dev-bravo/blob/main/pages/login.html#L49)
 - [x] GitHub profile link
 - [x] GitHub repository link
 
