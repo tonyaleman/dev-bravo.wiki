@@ -10,9 +10,9 @@ Concepts for the app, and the pages it will have.
 
 ## Signup Page
 
-<img width="3021" height="1150" alt="IMG_5896" src="https://github.com/user-attachments/assets/b0b9c369-241c-48ff-8d3a-0b8539ec98dd" />
+<img width="1121" height="500" alt="IMG_5896" src="https://github.com/user-attachments/assets/b0b9c369-241c-48ff-8d3a-0b8539ec98dd" />
 
 ## Library Page
 
-<img width="3021" height="1760" alt="IMG_5895" src="https://github.com/user-attachments/assets/4230b925-e6b6-4807-b01a-3404eb058379" />
+<img width="1050" height="450" alt="IMG_5895" src="https://github.com/user-attachments/assets/4230b925-e6b6-4807-b01a-3404eb058379" />
 
