@@ -1,8 +1,6 @@
-## Brainstorm
-
 ## App Idea
 
-GameLog will be an app that can store games that someone has finished, games that they want to play, and games that they are currently playing. It will also show what platform they played the game on such as Playstation, Xbox, Nintendo, or PC. 
+GameLog will be an app that can store games that someone has finished, games that they want to play, and games that they are currently playing. It will also show what platform they played the game on such as PlayStation, Xbox, Nintendo, or PC. 
 
 ## Intended Users
 Gamers may have come across an issue where they forgot if they finished a game, or if they forgot which platform they played on. 
