@@ -1,0 +1,1 @@
+Concepts for the app, and the pages it will have. 
